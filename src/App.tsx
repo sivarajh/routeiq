@@ -1,25 +1,29 @@
 import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { Header } from './components';
+import Home from './pages/Home';
+import TripPlanner from './pages/TripPlanner';
+import TripDetails from './pages/TripDetails';
+import TravelGuides from './pages/TravelGuides';
+import Attractions from './pages/Attractions';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <div className="min-h-screen bg-gray-50">
+        <Header />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/planner" element={<TripPlanner />} />
+          <Route path="/trip/:tripId" element={<TripDetails />} />
+          <Route path="/guides" element={<TravelGuides />} />
+          <Route path="/attractions" element={<Attractions />} />
+          <Route path="/hotels" element={<div className="min-h-screen flex items-center justify-center"><h1 className="text-2xl font-bold">Hotels - Coming Soon!</h1></div>} />
+          <Route path="/login" element={<div className="min-h-screen flex items-center justify-center"><h1 className="text-2xl font-bold">Login - Coming Soon!</h1></div>} />
+          <Route path="/register" element={<div className="min-h-screen flex items-center justify-center"><h1 className="text-2xl font-bold">Register - Coming Soon!</h1></div>} />
+        </Routes>
+      </div>
+    </Router>
   );
 }
 

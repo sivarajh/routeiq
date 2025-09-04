@@ -1,46 +1,154 @@
-# Getting Started with Create React App
+# Wanderlog Clone
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A comprehensive travel planning application inspired by Wanderlog.com, built with React, TypeScript, and Tailwind CSS.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+### 🏠 Homepage
+- Modern hero section with call-to-action
+- Feature showcase with key travel planning capabilities
+- Testimonials section
+- Responsive design
 
-### `npm start`
+### ✈️ Trip Planning
+- Create and manage multiple trips
+- Detailed itinerary planning by day
+- Activity management with completion tracking
+- Trip overview with budget and traveler information
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### 🎒 Packing List
+- Organized packing list by categories
+- Progress tracking
+- Add custom items with quantities and notes
+- Visual completion status
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+### 💰 Budget Tracking
+- Budget overview with spending progress
+- Category-based expense tracking
+- Add income and expenses
+- Visual budget utilization indicators
 
-### `npm test`
+### 🗺️ Travel Guides
+- Destination information and guides
+- Search and filter by categories
+- Popular destinations showcase
+- Travel tips and recommendations
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🏛️ Attractions Discovery
+- Comprehensive attraction database
+- Advanced filtering by category and price
+- Favorite attractions
+- Detailed attraction information with tips
 
-### `npm run build`
+### 📱 Responsive Design
+- Mobile-first approach
+- Responsive navigation
+- Optimized for all screen sizes
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Technology Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **Frontend**: React 18 with TypeScript
+- **Styling**: Tailwind CSS with custom utilities
+- **Routing**: React Router v6
+- **Icons**: Lucide React
+- **Build Tool**: Create React App
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Getting Started
 
-### `npm run eject`
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+### Installation
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd wanderlog-clone
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+3. Start the development server:
+```bash
+npm start
+```
 
-## Learn More
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Build for Production
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm run build
+```
+
+## Project Structure
+
+```
+src/
+├── components/           # Reusable UI components
+│   ├── Header.tsx       # Navigation header
+│   ├── Button.tsx       # Custom button component
+│   ├── Card.tsx         # Card layout components
+│   ├── PackingList.tsx  # Packing list functionality
+│   └── BudgetTracker.tsx # Budget tracking component
+├── pages/               # Page components
+│   ├── Home.tsx         # Homepage
+│   ├── TripPlanner.tsx  # Trip management
+│   ├── TripDetails.tsx  # Individual trip details
+│   ├── TravelGuides.tsx # Destination guides
+│   └── Attractions.tsx  # Attractions discovery
+├── App.tsx              # Main app component with routing
+├── index.tsx            # App entry point
+└── index.css            # Global styles and Tailwind imports
+```
+
+## Key Features Implementation
+
+### Trip Management
+- Create trips with destination, dates, and budget
+- Day-by-day itinerary planning
+- Activity tracking with completion status
+- Integrated packing list and budget tracking
+
+### Modern UI/UX
+- Clean, modern design inspired by Wanderlog
+- Intuitive navigation and user flows
+- Responsive layout for all devices
+- Smooth transitions and hover effects
+
+### Component Architecture
+- Reusable component library
+- Consistent styling with Tailwind utilities
+- TypeScript for type safety
+- Modular and maintainable code structure
+
+## Future Enhancements
+
+The following features could be added to further enhance the application:
+
+- [ ] **Road Trip Planner**: Interactive map-based route planning
+- [ ] **Reservation Management**: Integration with booking systems
+- [ ] **User Authentication**: Login/signup functionality
+- [ ] **Real Data Integration**: Connect to travel APIs
+- [ ] **Offline Support**: PWA capabilities
+- [ ] **Collaborative Planning**: Multi-user trip planning
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push to the branch
+5. Open a Pull Request
+
+## License
+
+This project is for educational purposes and is not affiliated with Wanderlog.com.
+
+---
+
+Built with ❤️ using React and TypeScript
